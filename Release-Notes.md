@@ -1,4 +1,4 @@
 This page will list all the Release Notes pages in reverse-chronological order (most recent at the top).
 
-- [Release Notes 2024-05-13](https://github.com/qudlaty/BloodAndBullets/wiki/Release-Notes-2024‐05‐13) - Added Rechargeable Weapons
-- [Release Notes 2024-05-09](https://github.com/qudlaty/BloodAndBullets/wiki/Release-Notes-2024‐05‐09)
+- [Release Notes 2024-05-13](https://github.com/qudlaty/BloodAndBullets/wiki/Release-Notes-2024‐05‐13) - Added rechargeable weapons
+- [Release Notes 2024-05-09](https://github.com/qudlaty/BloodAndBullets/wiki/Release-Notes-2024‐05‐09) - Enhanced log messages, added FancyButton, fixed reselecting
